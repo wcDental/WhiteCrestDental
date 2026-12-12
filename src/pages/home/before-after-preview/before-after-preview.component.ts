@@ -96,8 +96,8 @@ export class BeforeAfterPreviewComponent {
       categoryHi: 'कॉस्मेटिक डेंटिस्ट्री',
       description: 'A complete smile makeover correcting discoloration and spacing issues for a bright, uniform look.',
       descriptionHi: 'दांतों के रंग और गैप को ठीक करने के लिए संपूर्ण स्माइल मेकओवर, एक चमकदार और एकसमान मुस्कान के लिए।',
-      imgBefore: 'https://picsum.photos/seed/teethbefore1/400/300', 
-      imgAfter: 'https://picsum.photos/seed/teethafter1/400/300'
+      imgBefore: '/images/gallery/home-veneers-before.jpg', 
+      imgAfter: '/images/gallery/home-veneers-after.jpg'
     },
     {
       id: '2',
@@ -107,8 +107,8 @@ export class BeforeAfterPreviewComponent {
       categoryHi: 'दांतों की सफेदी',
       description: 'One hour in-office whitening session lifting the shade by 5 levels for a radiant natural smile.',
       descriptionHi: 'सिर्फ एक घंटे के इन-ऑफिस व्हाइटनिंग सत्र में दांतों की चमक को 5 शेड तक प्राकृतिक रूप से बढ़ाया गया।',
-      imgBefore: 'https://picsum.photos/seed/teethbefore2/400/300',
-      imgAfter: 'https://picsum.photos/seed/teethafter2/400/300'
+      imgBefore: '/images/gallery/home-whitening-before.jpg',
+      imgAfter: '/images/gallery/home-whitening-after.jpg'
     }
   ]);
 }

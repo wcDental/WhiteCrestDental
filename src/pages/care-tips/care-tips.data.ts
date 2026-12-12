@@ -67,7 +67,7 @@ export const CARE_TIPS_ARTICLES: CareTipArticle[] = [
     readTime: '5 min read',
     publishDate: 'Clinical Guide',
     featured: true,
-    featuredImage: 'https://picsum.photos/seed/dentalemergency/1200/600',
+    featuredImage: '/images/care-tips/10-signs-emergency.jpg',
     excerpt: 'Most dental problems do not go away on their own. Learn the top 10 warning symptoms that require immediate professional dental attention.',
     author: {
       name: 'White Crest Dental Clinical Team',
@@ -171,7 +171,7 @@ export const CARE_TIPS_ARTICLES: CareTipArticle[] = [
     readTime: '6 min read',
     publishDate: 'Preventive Guide',
     featured: false,
-    featuredImage: 'https://picsum.photos/seed/commondentalissues/1200/600',
+    featuredImage: '/images/care-tips/common-dental-problems.jpg',
     excerpt: 'From tooth decay and gum disease to bruxism and sensitivity, learn the symptoms, root causes, and proactive habits that protect your teeth.',
     author: {
       name: 'White Crest Dental Clinical Team',
@@ -459,7 +459,7 @@ export const CARE_TIPS_ARTICLES: CareTipArticle[] = [
     readTime: '6 min read',
     publishDate: 'Hygiene & Check-up Guide',
     featured: false,
-    featuredImage: 'https://picsum.photos/seed/teethcleaningfrequency/1200/600',
+    featuredImage: '/images/care-tips/teeth-cleaning-frequency.jpg',
     excerpt: 'Understand recommended cleaning frequencies, what happens during cleanings and check-ups, and the 7 major benefits of routine preventive care.',
     author: {
       name: 'White Crest Dental Hygiene & Diagnostic Team',
@@ -638,7 +638,7 @@ export const CARE_TIPS_ARTICLES: CareTipArticle[] = [
     readTime: '4 min read',
     publishDate: 'Daily Hygiene Guide',
     featured: false,
-    featuredImage: 'https://picsum.photos/seed/brushingguide/800/500',
+    featuredImage: '/images/care-tips/daily-oral-hygiene.jpg',
     excerpt: 'Learn the 2-minute brushing technique, proper angle for dental floss, and why alcohol-free antimicrobial rinses preserve gum health.',
     author: {
       name: 'White Crest Dental Preventive Team',
@@ -686,7 +686,7 @@ export const CARE_TIPS_ARTICLES: CareTipArticle[] = [
     readTime: '4 min read',
     publishDate: 'Restoration Care',
     featured: false,
-    featuredImage: 'https://picsum.photos/seed/veneerscare/800/500',
+    featuredImage: '/images/care-tips/veneers-and-crowns-care.jpg',
     excerpt: 'Essential maintenance dos and don\'ts to prevent chipping, staining, and margin decay around ceramic restorations.',
     author: {
       name: 'White Crest Prosthodontic Team',
@@ -734,7 +734,7 @@ export const CARE_TIPS_ARTICLES: CareTipArticle[] = [
     readTime: '3 min read',
     publishDate: 'Symptom Guide',
     featured: false,
-    featuredImage: 'https://picsum.photos/seed/toothsensitivity/800/500',
+    featuredImage: '/images/care-tips/tooth-sensitivity.jpg',
     excerpt: 'Understand why dentin tubules become exposed and how desensitizing formulas relieve discomfort while awaiting your visit.',
     author: {
       name: 'White Crest Dental Clinical Team',

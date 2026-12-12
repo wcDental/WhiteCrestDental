@@ -148,7 +148,7 @@ import { LanguageService } from '../../services/language.service';
             
             <div class="relative hidden lg:block">
               <div class="absolute inset-0 bg-teal-500 rounded-3xl transform rotate-3 opacity-20"></div>
-              <img src="https://picsum.photos/seed/dentalhygiene/800/600" class="relative rounded-3xl shadow-2xl w-full" alt="Dental Hygiene">
+              <img src="/images/clinic/general-dentistry.jpg" class="relative rounded-3xl shadow-2xl w-full object-cover" alt="Dental Hygiene and Clinical Care">
             </div>
           </div>
         </div>

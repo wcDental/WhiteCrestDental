@@ -121,7 +121,7 @@ export class DoctorsComponent implements OnInit {
       name: 'Dr. Sarah Bennett',
       role: 'Consultant Prosthodontist & Implantologist',
       roleHi: 'कंसल्टेंट प्रोस्थोडॉन्टिस्ट एवं इम्प्लांटोलॉजिस्ट',
-      image: 'https://picsum.photos/seed/doctor1/400/500',
+      image: '/images/doctors/doctor-sarah.jpg',
       bio: 'Over 15 years of experience in restorative surgery and full-mouth rehabilitation, helping patients regain chewing comfort and confidence.',
       bioHi: '15 से अधिक वर्षों के अनुभव के साथ रेस्टोरेटिव सर्जरी और फुल-माउथ रिहैबिलिटेशन में विशेषज्ञ।'
     },
@@ -129,7 +129,7 @@ export class DoctorsComponent implements OnInit {
       name: 'Dr. James Chen',
       role: 'Orthodontist & Dentofacial Orthopedics',
       roleHi: 'ऑर्थोडॉन्टिस्ट (Aligners & Braces)',
-      image: 'https://picsum.photos/seed/doctor2/400/500',
+      image: '/images/doctors/doctor-james.jpg',
       bio: 'Specializing in Invisalign and clear aligners to gently straighten teeth and craft harmonized, confident facial aesthetics.',
       bioHi: 'इनविज़िलाइन और क्लियर अलाइनर्स विशेषज्ञ, जो सौम्य और आधुनिक तकनीक से दांतों को सही आकार देते हैं।'
     }

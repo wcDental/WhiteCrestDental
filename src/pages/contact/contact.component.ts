@@ -335,29 +335,47 @@ import { LanguageService } from "../../services/language.service";
               </div>
             </div>
 
-            <!-- Map Placeholder -->
-            <div
-              class="bg-slate-100 rounded-3xl overflow-hidden h-64 border border-slate-200 shadow-inner relative group"
+            <!-- Clinic Location Map Card -->
+            <a
+              href="https://maps.google.com/?q=White+Crest+Dental+Greater+Noida+West"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="block bg-teal-50/40 rounded-3xl overflow-hidden h-64 border border-slate-200 shadow-inner relative group"
             >
-              <img
-                src="https://picsum.photos/seed/maplocation/800/400"
-                alt="Map Location"
-                class="w-full h-full object-cover filter grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500"
-              />
+              <!-- Clean Stylized Vector Map Backdrop -->
+              <svg class="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700" viewBox="0 0 800 400" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                <rect width="800" height="400" fill="#f1f5f9"/>
+                <!-- Parks / Green Zones -->
+                <rect x="40" y="30" width="160" height="110" rx="20" fill="#ccfbf1"/>
+                <rect x="570" y="240" width="180" height="120" rx="24" fill="#d1fae5"/>
+                <circle cx="660" cy="95" r="55" fill="#e0f2fe"/>
+                <!-- Expressway & Roads -->
+                <path d="M-20 320 L820 80" stroke="#ffffff" stroke-width="28" stroke-linecap="round"/>
+                <path d="M-20 320 L820 80" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="10 10"/>
+                <path d="M120 -10 L320 420" stroke="#ffffff" stroke-width="20"/>
+                <path d="M480 -10 L620 420" stroke="#ffffff" stroke-width="18"/>
+                <path d="M-20 150 L820 210" stroke="#ffffff" stroke-width="16"/>
+                <path d="M220 260 L540 160" stroke="#99f6e4" stroke-width="10" stroke-linecap="round"/>
+                <!-- Location Pin Pulse Ring -->
+                <circle cx="400" cy="195" r="44" fill="#14b8a6" fill-opacity="0.18"/>
+                <circle cx="400" cy="195" r="24" fill="#0d9488" fill-opacity="0.28"/>
+                <path d="M400 150 C382 150 368 164 368 182 C368 205 400 232 400 232 C400 232 432 205 432 182 C432 164 418 150 400 150 Z" fill="#0d9488" stroke="#ffffff" stroke-width="4"/>
+                <circle cx="400" cy="182" r="9" fill="#ffffff"/>
+              </svg>
               <div
-                class="absolute inset-0 flex items-center justify-center pointer-events-none"
+                class="absolute inset-0 flex items-end justify-center pb-6 pointer-events-none"
               >
                 <div
-                  class="bg-white/90 backdrop-blur-md px-6 py-3 rounded-full shadow-lg border border-slate-200 transform group-hover:scale-105 transition-transform duration-300"
+                  class="bg-white/95 backdrop-blur-md px-6 py-3 rounded-full shadow-lg border border-slate-200 transform group-hover:scale-105 transition-transform duration-300"
                 >
                   <span
-                    class="text-slate-900 font-bold text-sm flex items-center"
+                    class="text-slate-900 font-bold text-sm flex items-center gap-2"
                   >
                     {{ langService.t('findUsOnMaps') }}
                   </span>
                 </div>
               </div>
-            </div>
+            </a>
           </div>
 
           <!-- Form Panel -->

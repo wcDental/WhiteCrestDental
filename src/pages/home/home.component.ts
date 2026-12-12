@@ -42,9 +42,9 @@ import { LanguageService } from '../../services/language.service';
              <div class="mt-10 flex flex-wrap items-center gap-4 text-sm text-slate-500 font-medium">
                 <div class="flex items-center gap-3">
                   <div class="flex -space-x-3">
-                     <img src="https://picsum.photos/seed/p1/60/60" class="w-10 h-10 rounded-full border-2 border-white object-cover" alt="Patient">
-                     <img src="https://picsum.photos/seed/p2/60/60" class="w-10 h-10 rounded-full border-2 border-white object-cover" alt="Patient">
-                     <img src="https://picsum.photos/seed/p3/60/60" class="w-10 h-10 rounded-full border-2 border-white object-cover" alt="Patient">
+                     <img src="/images/patients/patient-1.jpg" class="w-10 h-10 rounded-full border-2 border-white object-cover" alt="Happy Dental Patient">
+                     <img src="/images/patients/patient-2.jpg" class="w-10 h-10 rounded-full border-2 border-white object-cover" alt="Happy Dental Patient">
+                     <img src="/images/patients/patient-3.jpg" class="w-10 h-10 rounded-full border-2 border-white object-cover" alt="Happy Dental Patient">
                   </div>
                   <span>{{ langService.t('lovedBy') }}</span>
                 </div>
@@ -174,12 +174,12 @@ export class HomeComponent implements OnInit {
   private meta: Meta = inject(Meta);
 
   images = [
-    'https://picsum.photos/seed/zen1/600/450',
-    'https://picsum.photos/seed/zen2/600/450',
-    'https://picsum.photos/seed/zen3/600/450',
-    'https://picsum.photos/seed/zen4/600/450',
-    'https://picsum.photos/seed/zen5/600/450',
-    'https://picsum.photos/seed/zen6/600/450'
+    '/images/clinic/sanctuary-1.jpg',
+    '/images/clinic/sanctuary-2.jpg',
+    '/images/clinic/sanctuary-3.jpg',
+    '/images/clinic/sanctuary-4.jpg',
+    '/images/clinic/sanctuary-5.jpg',
+    '/images/clinic/sanctuary-6.jpg'
   ];
 
   ngOnInit() {
