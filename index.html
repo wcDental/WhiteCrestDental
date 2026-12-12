@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <base href="./">
+  <base href="/">
   <!-- Favicons -->
   <link rel="icon" type="image/svg+xml" href="logo.svg">
   <link rel="icon" type="image/png" href="logo.png">
@@ -14,13 +14,14 @@
   <meta name="keywords" content="Dentist in Greater Noida West, Best Dental Clinic Noida, Dr Kritima Tripathi Dentist, Root Canal Specialist Noida, Dental Implants Greater Noida, Painless Dentistry, Cosmetic Dentistry, Practo Dentist Greater Noida, Teeth Whitening Noida, Invisalign Greater Noida">
   <meta name="author" content="Dr. Kritima Tripathi - White Crest Dental">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://whitecrestdental.in/">
   <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
 
   <!-- Open Graph / Social Media -->
   <meta property="og:title" content="White Crest Dental - Precision Care, Painless Dentistry | Greater Noida West">
   <meta property="og:description" content="Modern, patient-first dental clinic led by Dr. Kritima Tripathi (MDS). Painless root canals, dental implants, cosmetic smile design, and family dentistry. Verified on Practo.">
-  <meta property="og:image" content="https://www.whitecrestdental.in/og-image.png">
-  <meta property="og:url" content="https://www.whitecrestdental.in">
+  <meta property="og:image" content="https://whitecrestdental.in/og-image.png">
+  <meta property="og:url" content="https://whitecrestdental.in/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_IN">
   <meta property="og:site_name" content="White Crest Dental">
@@ -29,7 +30,14 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="White Crest Dental - Dr. Kritima Tripathi (MDS)">
   <meta name="twitter:description" content="Precision Care. Painless Dentistry in Greater Noida West & Noida. Book online via Practo or WhatsApp.">
-  <meta name="twitter:image" content="https://www.whitecrestdental.in/og-image.png">
+  <meta name="twitter:image" content="https://whitecrestdental.in/og-image.png">
+
+  <!-- Legacy Hash-URL Redirect Compatibility (e.g. /#/services -> /services) -->
+  <script>
+    if (window.location.hash && window.location.hash.startsWith('#/')) {
+      window.history.replaceState(null, '', window.location.hash.slice(1) + window.location.search);
+    }
+  </script>
 
   <!-- Structured Data (JSON-LD) for AI Agents, Search Engines & Knowledge Graphs -->
   <script type="application/ld+json">
@@ -38,12 +46,12 @@
       "@graph": [
         {
           "@type": ["Dentist", "MedicalClinic", "LocalBusiness"],
-          "@id": "https://www.whitecrestdental.in/#clinic",
+          "@id": "https://whitecrestdental.in/#clinic",
           "name": "White Crest Dental",
           "alternateName": "White Crest Dental Studio",
-          "url": "https://www.whitecrestdental.in",
-          "logo": "https://www.whitecrestdental.in/logo.png",
-          "image": "https://www.whitecrestdental.in/doctor-photo.png",
+          "url": "https://whitecrestdental.in",
+          "logo": "https://whitecrestdental.in/logo.png",
+          "image": "https://whitecrestdental.in/doctor-photo.png",
           "description": "White Crest Dental is a modern, patient-first dental clinic in Greater Noida West / Noida. Led by Dr. Kritima Tripathi (MDS), specializing in painless root canal treatments (RCT), dental implants, cosmetic dentistry, and comprehensive oral care.",
           "telephone": "+91-9000000000",
           "priceRange": "₹₹",
@@ -82,12 +90,12 @@
           ],
           "founder": {
             "@type": "Physician",
-            "@id": "https://www.whitecrestdental.in/#founder",
+            "@id": "https://whitecrestdental.in/#founder",
             "name": "Dr. Kritima Tripathi",
             "jobTitle": "Founder & Chief Dental Surgeon",
             "gender": "Female",
             "description": "With over 11 years of experience, Dr. Kritima Tripathi specializes in painless root canals, cosmetic smile transformations, and restorative implant dentistry. BDS, MDS in Conservative Dentistry & Endodontics. 100% recommended on Practo.",
-            "image": "https://www.whitecrestdental.in/doctor-photo.png",
+            "image": "https://whitecrestdental.in/doctor-photo.png",
             "medicalSpecialty": [
               "Conservative Dentistry",
               "Endodontics",
@@ -200,6 +208,21 @@
 </script>
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased">
-  <app-root></app-root>
+  <app-root>
+    <main style="max-width:960px;margin:40px auto;padding:20px;font-family:Inter,sans-serif;color:#0f172a;">
+      <h1>White Crest Dental — Precision Care. Painless Dentistry.</h1>
+      <p>Led by <strong>Dr. Kritima Tripathi (BDS, MDS — Conservative Dentistry &amp; Endodontics)</strong>, White Crest Dental provides gentle, modern dental care in Greater Noida West &amp; Noida, Uttar Pradesh, India.</p>
+      <h2>Specialized Dental Services</h2>
+      <ul>
+        <li><a href="/services/root-canals">Painless Root Canal Treatment (RCT)</a></li>
+        <li><a href="/services/dental-implants">Dental Implants &amp; Prosthetic Restorations</a></li>
+        <li><a href="/services/veneers">Porcelain Veneers &amp; Smile Makeovers</a></li>
+        <li><a href="/services/invisalign">Invisalign Clear Aligners &amp; Braces</a></li>
+        <li><a href="/services/teeth-whitening">Professional Teeth Whitening</a></li>
+        <li><a href="/services/cleaning-and-polishing">Ultrasonic Cleaning &amp; Polishing</a></li>
+      </ul>
+      <p><a href="/services">Explore All 24 Dental Services</a> | <a href="/care-tips">Oral Care Tips</a> | <a href="/doctors">Meet Our Team</a> | <a href="/contact">Book an Appointment</a></p>
+    </main>
+  </app-root>
 </body>
 </html>
