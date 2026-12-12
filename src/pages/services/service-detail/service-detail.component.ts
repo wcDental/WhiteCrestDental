@@ -215,7 +215,7 @@ export class ServiceDetailComponent {
   });
 
   heroImage = computed<string>(() => {
-    return this.serviceItem()?.image || ('https://picsum.photos/seed/' + this.normalizedSlug() + '/1200/600');
+    return this.serviceItem()?.image || '/images/clinic/sanctuary-1.jpg';
   });
 
   title = computed(() => {

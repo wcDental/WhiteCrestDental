@@ -142,19 +142,19 @@ export class GalleryComponent implements OnInit {
       categoryHi: 'कॉस्मेटिक (Cosmetic)',
       description: 'Corrected severe discoloration and spacing issues with 8 upper veneers.',
       descriptionHi: '8 ऊपरी विनियर की मदद से दांतों के गंभीर दाग-धब्बे और बीच के खाली स्थान (spacing) को ठीक किया गया।',
-      imgBefore: 'https://picsum.photos/seed/veneer_before/400/300',
-      imgAfter: 'https://picsum.photos/seed/veneer_after/400/300'
+      imgBefore: '/images/gallery/veneers-before.jpg',
+      imgAfter: '/images/gallery/veneers-after.jpg'
     },
     {
       id: '2',
-      title: 'Full Arch Restoration',
-      titleHi: 'फुल आर्च रेस्टोरेशन (Full Arch Implants)',
+      title: 'Ceramic Implant Crown',
+      titleHi: 'सिरेमिक इम्प्लांट क्राउन (Ceramic Implant Crown)',
       category: 'Implants',
       categoryHi: 'इम्प्लांट्स (Implants)',
-      description: 'Replaced missing teeth with a fixed implant-supported bridge.',
-      descriptionHi: 'खोए हुए दांतों की जगह फिक्स्ड इम्प्लांट-सपोर्टेड ब्रिज लगाकर स्वाभाविक मुस्कान और चबाने की क्षमता लौटाई।',
-      imgBefore: 'https://picsum.photos/seed/implant_before/400/300',
-      imgAfter: 'https://picsum.photos/seed/implant_after/400/300'
+      description: 'Replaced a severely discolored failing tooth with a natural zirconia implant crown.',
+      descriptionHi: 'बदरंग और कमजोर हो चुके दांत को हटाकर प्राकृतिक दिखने वाला मजबूत जिरकोनिया इम्प्लांट क्राउन लगाया गया।',
+      imgBefore: '/images/gallery/implant-before.jpg',
+      imgAfter: '/images/gallery/implant-after.jpg'
     },
     {
       id: '3',
@@ -164,8 +164,8 @@ export class GalleryComponent implements OnInit {
       categoryHi: 'ऑर्थोडॉन्टिक्स (Orthodontics)',
       description: '12-month treatment to correct crowding and improve bite alignment.',
       descriptionHi: '12 महीने के पारदर्शी अलाइनर उपचार से टेढ़े-मेढ़े दांतों को सीधा किया और सही बाइट हासिल की।',
-      imgBefore: 'https://picsum.photos/seed/ortho_before/400/300',
-      imgAfter: 'https://picsum.photos/seed/ortho_after/400/300'
+      imgBefore: '/images/gallery/invisalign-before.jpg',
+      imgAfter: '/images/gallery/invisalign-after.jpg'
     },
     {
       id: '4',
@@ -175,8 +175,8 @@ export class GalleryComponent implements OnInit {
       categoryHi: 'व्हाइटनिंग (Whitening)',
       description: 'One-hour in-office session achieved 6 shades lighter.',
       descriptionHi: 'केवल एक घंटे के क्लिनिकल सेशन में दांत 6 शेड अधिक चमकदार और सफेद बने।',
-      imgBefore: 'https://picsum.photos/seed/white_before/400/300',
-      imgAfter: 'https://picsum.photos/seed/white_after/400/300'
+      imgBefore: '/images/gallery/zoom-whitening-before.jpg',
+      imgAfter: '/images/gallery/zoom-whitening-after.jpg'
     },
     {
       id: '5',
@@ -186,8 +186,8 @@ export class GalleryComponent implements OnInit {
       categoryHi: 'कॉस्मेटिक (Cosmetic)',
       description: 'Repaired chipped front incisor with composite bonding.',
       descriptionHi: 'सामने के टूटे/चटके हुए दांत की कम्पोजिट बॉन्डिंग से सटीक और प्राकृतिक मरम्मत की गई।',
-      imgBefore: 'https://picsum.photos/seed/bond_before/400/300',
-      imgAfter: 'https://picsum.photos/seed/bond_after/400/300'
+      imgBefore: '/images/gallery/dental-bonding-before.jpg',
+      imgAfter: '/images/gallery/dental-bonding-after.jpg'
     },
     {
       id: '6',
@@ -197,8 +197,8 @@ export class GalleryComponent implements OnInit {
       categoryHi: 'रेस्टोरेटिव (Restorative)',
       description: 'Replaced an old metal filling with a natural-looking ceramic crown.',
       descriptionHi: 'पुरानी मेटल फिलिंग को हटाकर मजबूत और प्राकृतिक दिखने वाले सिरेमिक कैप/क्राउन से सुरक्षित किया।',
-      imgBefore: 'https://picsum.photos/seed/crown_before/400/300',
-      imgAfter: 'https://picsum.photos/seed/crown_after/400/300'
+      imgBefore: '/images/gallery/ceramic-crown-before.jpg',
+      imgAfter: '/images/gallery/ceramic-crown-after.jpg'
     }
   ]);
 
